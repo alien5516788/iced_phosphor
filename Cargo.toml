@@ -11,17 +11,20 @@ categories = ["gui"]
 exclude = ["assets/**/selection.json", "tools/", "screenshots/"]
 
 [dependencies]
+iced_widget = { version = "0.14", optional = true }
+
+[dev-dependencies]
 iced = "0.14"
 
 [features]
 default = ["regular"]
 full = ["thin", "light", "regular", "bold", "fill", "duotone"]
-thin = []
-light = []
-regular = []
-bold = []
-fill = []
-duotone = []
+thin = ["dep:iced_widget"]
+light = ["dep:iced_widget"]
+regular = ["dep:iced_widget"]
+bold = ["dep:iced_widget"]
+fill = ["dep:iced_widget"]
+duotone = ["dep:iced_widget"]
 
 [[example]]
 name = "showcase"
@@ -30,11 +33,3 @@ required-features = ["thin", "light", "regular", "bold", "fill", "duotone"]
 [[example]]
 name = "usage"
 required-features = ["regular", "fill"]
-
-[[test]]
-name = "icons"
-required-features = ["thin", "light", "regular", "bold", "fill", "duotone"]
-
-[[test]]
-name = "fonts"
-required-features = ["thin", "light", "regular", "bold", "fill", "duotone"]

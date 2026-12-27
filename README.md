@@ -21,7 +21,7 @@ Add the crate to your `Cargo.toml`:
 iced_phosphor = { git = "https://github.com/alien5516788/iced_phosphor" }
 ```
 
-By default only `Regular` weight is enabled.
+By default only the `regular` weight is enabled. The library uses `iced_widget` and leaves the renderer, window system and executor choices to your Iced 0.14 application.
 
 Enable specific weights:
 
@@ -76,6 +76,14 @@ fn view(_: &()) -> Element<'_, ()> {
     .into()
 }
 ```
+
+## Development
+
+Run `cargo test` to test the default weight. Run `cargo test --all-features --all-targets` to test every weight and compile both examples. The examples and tests use the full `iced` crate as a development dependency.
+
+Iced 0.14 requires a renderer for release builds. Applications supply one through their Iced features. For a standalone release build of this library, use `cargo build --release --features iced_widget/wgpu`.
+
+Run `python3 tools/generate.py` after changing the assets. The generator reads the font families, icon names, aliases and codepoints from each weight's `selection.json` and writes all Rust files in `src/` and the icon tests in `tests/icons.rs`. Run `python3 tools/generate.py --check` to verify these files without rewriting them.
 
 ## Credits
 
