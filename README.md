@@ -18,7 +18,7 @@ Add the crate to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-iced_phosphor = { git = "https://github.com/parsec64/iced_phosphor" }
+iced_phosphor = { git = "https://github.com/alien5516788/iced_phosphor" }
 ```
 
 By default only `Regular` weight is enabled.
@@ -27,7 +27,7 @@ Enable specific weights:
 
 ```toml
 iced_phosphor = {
-    git = "https://github.com/parsec64/iced_phosphor",
+    git = "https://github.com/alien5516788/iced_phosphor",
     features = ["fill", "regular"]
 }
 ```
@@ -36,7 +36,7 @@ Enable all at once:
 
 ```toml
 iced_phosphor = {
-    git = "https://github.com/parsec64/iced_phosphor",
+    git = "https://github.com/alien5516788/iced_phosphor",
     features = ["full"]
 }
 ```
