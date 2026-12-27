@@ -700,8 +700,13 @@ pub fn article_ny_times<'a>() -> Text<'a> {
     create_icon(0xE5E2, FONT_THIN)
 }
 
-/// Returns the `asclepius thin caduceus` icon.
-pub fn asclepius_thin_caduceus<'a>() -> Text<'a> {
+/// Returns the `asclepius` icon.
+pub fn asclepius<'a>() -> Text<'a> {
+    create_icon(0xEE34, FONT_THIN)
+}
+
+/// Returns the `caduceus` icon.
+pub fn caduceus<'a>() -> Text<'a> {
     create_icon(0xEE34, FONT_THIN)
 }
 
@@ -1135,8 +1140,13 @@ pub fn bowling_ball<'a>() -> Text<'a> {
     create_icon(0xEA34, FONT_THIN)
 }
 
-/// Returns the `box arrow down thin archive box` icon.
-pub fn box_arrow_down_thin_archive_box<'a>() -> Text<'a> {
+/// Returns the `box arrow down` icon.
+pub fn box_arrow_down<'a>() -> Text<'a> {
+    create_icon(0xE00E, FONT_THIN)
+}
+
+/// Returns the `archive box` icon.
+pub fn archive_box<'a>() -> Text<'a> {
     create_icon(0xE00E, FONT_THIN)
 }
 
@@ -2890,8 +2900,13 @@ pub fn file_csv<'a>() -> Text<'a> {
     create_icon(0xEB1C, FONT_THIN)
 }
 
-/// Returns the `file dashed thin file dotted` icon.
-pub fn file_dashed_thin_file_dotted<'a>() -> Text<'a> {
+/// Returns the `file dashed` icon.
+pub fn file_dashed<'a>() -> Text<'a> {
+    create_icon(0xE704, FONT_THIN)
+}
+
+/// Returns the `file dotted` icon.
+pub fn file_dotted<'a>() -> Text<'a> {
     create_icon(0xE704, FONT_THIN)
 }
 
@@ -2935,8 +2950,13 @@ pub fn file_lock<'a>() -> Text<'a> {
     create_icon(0xE95C, FONT_THIN)
 }
 
-/// Returns the `file magnifying glass thin file search` icon.
-pub fn file_magnifying_glass_thin_file_search<'a>() -> Text<'a> {
+/// Returns the `file magnifying glass` icon.
+pub fn file_magnifying_glass<'a>() -> Text<'a> {
+    create_icon(0xE238, FONT_THIN)
+}
+
+/// Returns the `file search` icon.
+pub fn file_search<'a>() -> Text<'a> {
     create_icon(0xE238, FONT_THIN)
 }
 
@@ -3200,13 +3220,23 @@ pub fn flying_saucer<'a>() -> Text<'a> {
     create_icon(0xEB4A, FONT_THIN)
 }
 
-/// Returns the `folder thin folder notch` icon.
-pub fn folder_thin_folder_notch<'a>() -> Text<'a> {
+/// Returns the `folder` icon.
+pub fn folder<'a>() -> Text<'a> {
     create_icon(0xE24A, FONT_THIN)
 }
 
-/// Returns the `folder dashed thin folder dotted` icon.
-pub fn folder_dashed_thin_folder_dotted<'a>() -> Text<'a> {
+/// Returns the `folder notch` icon.
+pub fn folder_notch<'a>() -> Text<'a> {
+    create_icon(0xE24A, FONT_THIN)
+}
+
+/// Returns the `folder dashed` icon.
+pub fn folder_dashed<'a>() -> Text<'a> {
+    create_icon(0xE8F8, FONT_THIN)
+}
+
+/// Returns the `folder dotted` icon.
+pub fn folder_dotted<'a>() -> Text<'a> {
     create_icon(0xE8F8, FONT_THIN)
 }
 
@@ -3215,18 +3245,33 @@ pub fn folder_lock<'a>() -> Text<'a> {
     create_icon(0xEA3C, FONT_THIN)
 }
 
-/// Returns the `folder minus thin folder notch minus` icon.
-pub fn folder_minus_thin_folder_notch_minus<'a>() -> Text<'a> {
+/// Returns the `folder minus` icon.
+pub fn folder_minus<'a>() -> Text<'a> {
     create_icon(0xE254, FONT_THIN)
 }
 
-/// Returns the `folder open thin folder notch open` icon.
-pub fn folder_open_thin_folder_notch_open<'a>() -> Text<'a> {
+/// Returns the `folder notch minus` icon.
+pub fn folder_notch_minus<'a>() -> Text<'a> {
+    create_icon(0xE254, FONT_THIN)
+}
+
+/// Returns the `folder open` icon.
+pub fn folder_open<'a>() -> Text<'a> {
     create_icon(0xE256, FONT_THIN)
 }
 
-/// Returns the `folder plus thin folder notch plus` icon.
-pub fn folder_plus_thin_folder_notch_plus<'a>() -> Text<'a> {
+/// Returns the `folder notch open` icon.
+pub fn folder_notch_open<'a>() -> Text<'a> {
+    create_icon(0xE256, FONT_THIN)
+}
+
+/// Returns the `folder plus` icon.
+pub fn folder_plus<'a>() -> Text<'a> {
+    create_icon(0xE258, FONT_THIN)
+}
+
+/// Returns the `folder notch plus` icon.
+pub fn folder_notch_plus<'a>() -> Text<'a> {
     create_icon(0xE258, FONT_THIN)
 }
 
@@ -3235,8 +3280,13 @@ pub fn folder_simple<'a>() -> Text<'a> {
     create_icon(0xE25A, FONT_THIN)
 }
 
-/// Returns the `folder simple dashed thin folder simple dotted` icon.
-pub fn folder_simple_dashed_thin_folder_simple_dotted<'a>() -> Text<'a> {
+/// Returns the `folder simple dashed` icon.
+pub fn folder_simple_dashed<'a>() -> Text<'a> {
+    create_icon(0xEC2A, FONT_THIN)
+}
+
+/// Returns the `folder simple dotted` icon.
+pub fn folder_simple_dotted<'a>() -> Text<'a> {
     create_icon(0xEC2A, FONT_THIN)
 }
 
@@ -3980,8 +4030,13 @@ pub fn images_square<'a>() -> Text<'a> {
     create_icon(0xE834, FONT_THIN)
 }
 
-/// Returns the `infinity thin lemniscate` icon.
-pub fn infinity_thin_lemniscate<'a>() -> Text<'a> {
+/// Returns the `infinity` icon.
+pub fn infinity<'a>() -> Text<'a> {
+    create_icon(0xE634, FONT_THIN)
+}
+
+/// Returns the `lemniscate` icon.
+pub fn lemniscate<'a>() -> Text<'a> {
     create_icon(0xE634, FONT_THIN)
 }
 
@@ -5560,8 +5615,13 @@ pub fn projector_screen_chart<'a>() -> Text<'a> {
     create_icon(0xE65A, FONT_THIN)
 }
 
-/// Returns the `pulse thin activity` icon.
-pub fn pulse_thin_activity<'a>() -> Text<'a> {
+/// Returns the `pulse` icon.
+pub fn pulse<'a>() -> Text<'a> {
+    create_icon(0xE000, FONT_THIN)
+}
+
+/// Returns the `activity` icon.
+pub fn activity<'a>() -> Text<'a> {
     create_icon(0xE000, FONT_THIN)
 }
 
@@ -5840,13 +5900,23 @@ pub fn scroll<'a>() -> Text<'a> {
     create_icon(0xEB7A, FONT_THIN)
 }
 
-/// Returns the `seal thin circle wavy` icon.
-pub fn seal_thin_circle_wavy<'a>() -> Text<'a> {
+/// Returns the `seal` icon.
+pub fn seal<'a>() -> Text<'a> {
     create_icon(0xE604, FONT_THIN)
 }
 
-/// Returns the `seal check thin circle wavy check` icon.
-pub fn seal_check_thin_circle_wavy_check<'a>() -> Text<'a> {
+/// Returns the `circle wavy` icon.
+pub fn circle_wavy<'a>() -> Text<'a> {
+    create_icon(0xE604, FONT_THIN)
+}
+
+/// Returns the `seal check` icon.
+pub fn seal_check<'a>() -> Text<'a> {
+    create_icon(0xE606, FONT_THIN)
+}
+
+/// Returns the `circle wavy check` icon.
+pub fn circle_wavy_check<'a>() -> Text<'a> {
     create_icon(0xE606, FONT_THIN)
 }
 
@@ -5855,13 +5925,23 @@ pub fn seal_percent<'a>() -> Text<'a> {
     create_icon(0xE60A, FONT_THIN)
 }
 
-/// Returns the `seal question thin circle wavy question` icon.
-pub fn seal_question_thin_circle_wavy_question<'a>() -> Text<'a> {
+/// Returns the `seal question` icon.
+pub fn seal_question<'a>() -> Text<'a> {
     create_icon(0xE608, FONT_THIN)
 }
 
-/// Returns the `seal warning thin circle wavy warning` icon.
-pub fn seal_warning_thin_circle_wavy_warning<'a>() -> Text<'a> {
+/// Returns the `circle wavy question` icon.
+pub fn circle_wavy_question<'a>() -> Text<'a> {
+    create_icon(0xE608, FONT_THIN)
+}
+
+/// Returns the `seal warning` icon.
+pub fn seal_warning<'a>() -> Text<'a> {
+    create_icon(0xE60C, FONT_THIN)
+}
+
+/// Returns the `circle wavy warning` icon.
+pub fn circle_wavy_warning<'a>() -> Text<'a> {
     create_icon(0xE60C, FONT_THIN)
 }
 
@@ -6745,8 +6825,13 @@ pub fn text_align_right<'a>() -> Text<'a> {
     create_icon(0xE486, FONT_THIN)
 }
 
-/// Returns the `text b thin text bolder` icon.
-pub fn text_b_thin_text_bolder<'a>() -> Text<'a> {
+/// Returns the `text b` icon.
+pub fn text_b<'a>() -> Text<'a> {
+    create_icon(0xE5BE, FONT_THIN)
+}
+
+/// Returns the `text bolder` icon.
+pub fn text_bolder<'a>() -> Text<'a> {
     create_icon(0xE5BE, FONT_THIN)
 }
 
@@ -7040,8 +7125,13 @@ pub fn tray<'a>() -> Text<'a> {
     create_icon(0xE4AA, FONT_THIN)
 }
 
-/// Returns the `tray arrow down thin archive tray` icon.
-pub fn tray_arrow_down_thin_archive_tray<'a>() -> Text<'a> {
+/// Returns the `tray arrow down` icon.
+pub fn tray_arrow_down<'a>() -> Text<'a> {
+    create_icon(0xE010, FONT_THIN)
+}
+
+/// Returns the `archive tray` icon.
+pub fn archive_tray<'a>() -> Text<'a> {
     create_icon(0xE010, FONT_THIN)
 }
 

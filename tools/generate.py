@@ -122,22 +122,18 @@ def load_icons(selection_path: Path, weight: str) -> list[tuple[str, int]]:
         ):
             raise ValueError(f"Invalid Unicode codepoint for icon {original_name!r}")
 
-        # Remove the font-weight suffix when present.
-        # The directory name determines the font weight.
-        suffix = f"-{weight}"
+        # Each alias has its own weight suffix, e.g. "folder-bold, folder-notch-bold".
+        for alias in original_name.split(","):
+            name = alias.strip().removesuffix(f"-{weight}")
+            function_name = to_rust_identifier(name)
 
-        if original_name.endswith(suffix):
-            original_name = original_name.removesuffix(suffix)
+            if function_name in seen_names:
+                raise ValueError(
+                    f"Duplicate function name {function_name!r} in {selection_path}"
+                )
 
-        function_name = to_rust_identifier(original_name)
-
-        if function_name in seen_names:
-            raise ValueError(
-                f"Duplicate function name {function_name!r} in {selection_path}"
-            )
-
-        seen_names.add(function_name)
-        icons.append((function_name, codepoint))
+            seen_names.add(function_name)
+            icons.append((function_name, codepoint))
 
     return icons
 
@@ -213,7 +209,7 @@ def main() -> int:
 
             output_path.write_text(source, encoding="utf-8")
 
-            print(f"Generated src/{weight}.rs ({len(icons)} icons)")
+            print(f"Generated src/{weight}.rs ({len(icons)} icon functions)")
 
     except (OSError, json.JSONDecodeError, ValueError) as error:
         print(f"Error: {error}", file=sys.stderr)
