@@ -1,14 +1,17 @@
 [package]
 name = "iced_phosphor"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "Phosphor Icons for the Iced GUI library"
 license = "MIT"
-repository = "https://github.com/parsec64/iced_phosphor"
+repository = "https://github.com/alien5516788/iced_phosphor"
 readme = "README.md"
 keywords = ["iced", "icons", "phosphor", "gui"]
 categories = ["gui"]
 exclude = ["assets/**/selection.json", "tools/", "screenshots/"]
+
+[package.metadata.docs.rs]
+all-features = true
 
 [dependencies]
 iced_widget = { version = "0.14", optional = true }

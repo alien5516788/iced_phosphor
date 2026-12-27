@@ -1229,7 +1229,7 @@ dependencies = [
 
 [[package]]
 name = "iced_phosphor"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "iced",
  "iced_widget",

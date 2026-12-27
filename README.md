@@ -1,5 +1,7 @@
 # iced_phosphor
 
+[crates.io](https://crates.io/crates/iced_phosphor) · [API documentation](https://docs.rs/iced_phosphor/)
+
 Phosphor Icons for [Iced](https://iced.rs/), a cross-platform GUI library for Rust.
 
 This crate bundles the Phosphor font files and provides icon functions that return Iced `Text` widgets.
@@ -10,40 +12,50 @@ This crate bundles the Phosphor font files and provides icon functions that retu
 - Generated Rust functions for the icons included in the Phosphor selection files.
 - Icon functions return `iced::widget::Text` widgets.
 
-![Showcase](./screenshots/showcase.png)
+![Phosphor icons in all six weights](./screenshots/showcase.png)
 
 ## Installation
 
-Add the crate to your `Cargo.toml`:
+Add `iced_phosphor` from crates.io to your Iced 0.14 project.
+
+```sh
+cargo add iced_phosphor
+```
+
+Or add the dependency directly to `Cargo.toml`.
 
 ```toml
 [dependencies]
-iced_phosphor = { git = "https://github.com/alien5516788/iced_phosphor" }
+iced_phosphor = "0.2.0"
 ```
 
-By default only the `regular` weight is enabled. The library uses `iced_widget` and leaves the renderer, window system and executor choices to your Iced 0.14 application.
+The library uses `iced_widget` and leaves the renderer, window system and executor choices to your application.
 
-Enable specific weights:
+### Icon weights
+
+Only `regular` is enabled by default. Use `features` to add weights. To use just `thin` and `bold`, disable the default weight as shown below.
 
 ```toml
-iced_phosphor = {
-    git = "https://github.com/alien5516788/iced_phosphor",
-    features = ["fill", "regular"]
-}
+iced_phosphor = { version = "0.2.0", default-features = false, features = ["thin", "bold"] }
 ```
 
-Enable all at once:
+Use `full` to enable all six weights.
 
 ```toml
-iced_phosphor = {
-    git = "https://github.com/alien5516788/iced_phosphor",
-    features = ["full"]
-}
+iced_phosphor = { version = "0.2.0", features = ["full"] }
 ```
 
-Available features: `thin`, `light`, `regular`, `bold`, `fill`, `duotone`, `full`.
+Individual weight features are `thin`, `light`, `regular`, `bold`, `fill`, and `duotone`.
 
 ## Usage
+
+This example uses the default `regular` weight and adds `fill`. Register both fonts before calling their icon functions.
+
+```toml
+[dependencies]
+iced = "0.14"
+iced_phosphor = { version = "0.2.0", features = ["fill"] }
+```
 
 ```rust
 use iced::widget::{column, text};
